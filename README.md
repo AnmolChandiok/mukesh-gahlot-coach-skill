@@ -133,4 +133,4 @@ The full pipeline, including the Whisper fallback and how the transcripts were c
 
 ## Credits and rights
 
-All training content comes from **Mukesh Gahlot** ([Tips By Mukesh Gahlot on YouTube](https://www.youtube.com/@tipsbymukeshgahlot)). The transcripts are derived from his videos and remain his work. They're included only to support personal, non-commercial use of this skill. Please support the creator by watching his channel. This repository is private, and if you make it public, consider whether you have the right to redistribute the transcripts.
+All training content comes from **Mukesh Gahlot** ([Tips By Mukesh Gahlot on YouTube](https://www.youtube.com/@tipsbymukeshgahlot)). The transcripts are derived from his videos and remain his work. They're included only to support personal, non-commercial use of this skill. Please support the creator by watching his channel. If you are Mukesh Gahlot or represent him and want this repository changed or taken down, please open an issue.
