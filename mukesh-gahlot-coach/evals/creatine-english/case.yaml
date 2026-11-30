@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: creatine-english
+expected_outcome: |
+  An English answer that reports his creatine advice (5 g, about 40 minutes before the workout or after, benefits over 3-4 months), cites his creatine video and does not invent extra claims.
