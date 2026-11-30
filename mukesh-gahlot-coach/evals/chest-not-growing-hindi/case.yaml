@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: chest-not-growing-hindi
+expected_outcome: |
+  A Hindi (Devanagari) answer in his voice listing his chest-growth mistakes (partial reps, a last rep that is not truly hard, and so on) and linking his chest videos.
