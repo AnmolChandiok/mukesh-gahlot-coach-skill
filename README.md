@@ -1,6 +1,23 @@
-# Mukesh Gahlot Coach: a Claude skill
+<p align="center">
+  <img src="docs/images/banner.png" alt="Mukesh Gahlot Coach: a Claude skill that answers gym, diet and supplement questions in his style, from 610 of his YouTube videos" width="100%">
+</p>
 
-A [Claude skill](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview) that coaches you the way Mukesh Gahlot does on his YouTube channel **Tips By Mukesh Gahlot**. It uses his voice, his rules and his numbers, and every answer is backed by transcripts of 610 of his videos.
+# Mukesh Gahlot Coach: an AI gym and diet coach skill for Claude
+
+A [Claude skill](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview) that coaches you the way Mukesh Gahlot does on his YouTube channel **Tips By Mukesh Gahlot**: workouts, fat loss, bulking, protein and supplements, in **Hinglish, Hindi or English**. It uses his voice, his rules and his numbers, and every answer is backed by transcripts of 610 of his videos, with links to the videos it used.
+
+<p>
+  <img alt="Claude skill" src="https://img.shields.io/badge/Claude-skill-d97757">
+  <img alt="610 video transcripts" src="https://img.shields.io/badge/transcripts-610%20videos-555">
+  <img alt="Hinglish, Hindi, English" src="https://img.shields.io/badge/answers%20in-Hinglish%20%C2%B7%20Hindi%20%C2%B7%20English-555">
+  <img alt="Test score 100% with the skill, 35% without" src="https://img.shields.io/badge/tests-100%25%20vs%2035%25%20without-2ea44f">
+</p>
+
+**Quick install (Claude Code):**
+
+```bash
+git clone https://github.com/AnmolChandiok/mukesh-gahlot-coach-skill.git && cp -R mukesh-gahlot-coach-skill/mukesh-gahlot-coach ~/.claude/skills/
+```
 
 > **This is not Mukesh Gahlot.** It's an AI coach built from his public videos, and it says so at the start of every conversation. It isn't affiliated with or endorsed by him. For his real advice, watch his channel: the skill links the source videos in every answer.
 
@@ -51,7 +68,7 @@ Start a new Claude Code session and ask a fitness question "like Mukesh sir". Th
    cd mukesh-gahlot-coach-skill && zip -r mukesh-gahlot-coach.zip mukesh-gahlot-coach
    ```
 
-   You can also download `mukesh-gahlot-coach.skill` from the Releases page if one is attached.
+   You can also download `mukesh-gahlot-coach.skill` from the [latest release](https://github.com/AnmolChandiok/mukesh-gahlot-coach-skill/releases/latest).
 2. In Claude.ai, go to **Settings → Capabilities → Skills → Upload skill** and choose the zip.
 3. Make sure **Code execution** is on, so the skill can run its search script.
 4. Start a chat (or a Project) and ask away.
@@ -130,6 +147,10 @@ The full pipeline, including the Whisper fallback and how the transcripts were c
 - 7 of the 617 videos (music-only clips and Shorts) have no speech, so they have no transcript.
 - Coverage runs up to **November 2026**. Newer videos need the pipeline to be run again.
 - This is not medical advice.
+
+## Contributing
+
+New test questions, better Hindi search terms and fixes to garbled transcripts are all welcome. Open an issue or a pull request. If the coach helped you, a ⭐ helps other people find it.
 
 ## Credits and rights
 
